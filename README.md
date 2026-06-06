@@ -83,38 +83,6 @@ Com alertas antecipados e acessíveis, o produtor rural pode tomar decisões pre
 
 ---
 
-## 🚀 Como Rodar
-
-### Pré-requisitos
-
-- Flutter SDK 3.x instalado → [flutter.dev](https://flutter.dev/docs/get-started/install)
-- Android Studio ou VS Code com extensão Flutter
-- Dispositivo Android físico ou emulador (Android 6.0+)
-
-
-<<<<<<< HEAD
-=======
-```bash
-# 1. Entre na pasta do projeto
-cd agrosat
-
-# 2. Instale as dependências
-flutter pub get
-
-# 3. Execute o app
-flutter run
-
-# 4. Gerar APK
-flutter build apk --release
-# APK em: build/app/outputs/flutter-apk/app-release.apk
-```
-
-### Verificar instalação
-
-```bash
-flutter doctor
-```
-
 ---
 
 ## 📱 Telas do Aplicativo
@@ -158,7 +126,6 @@ flutter doctor
 
 
 ---
->>>>>>> 0f6058a411f9027a5abb2b90ec6a7c4578567a60
 
 
 *AgroSat — Do espaço para o campo.*
